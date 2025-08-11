@@ -1,0 +1,13 @@
+services:
+  easypanel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      platform: linux/arm/v7
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
