@@ -1,9 +1,11 @@
+version: "3.9"
+
 services:
   easypanel:
+    platform: linux/arm/v7
     build:
       context: .
       dockerfile: Dockerfile
-      platform: linux/arm/v7
     ports:
       - "3000:3000"
     environment:
